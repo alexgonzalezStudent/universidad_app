@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/instance/
+*.pyc
+
+# Node / React
+backend/frontend/node_modules/
+backend/frontend/dist/
+
+# Variables de entorno y bloqueos
+.env
+.DS_Store
