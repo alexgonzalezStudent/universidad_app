@@ -1,13 +1,17 @@
-# Python
+# Python (Bloquea entornos en la raíz y en subcarpetas)
+.venv/
+venv/
 backend/venv/
 backend/.venv/
-backend/__pycache__/
+__pycache__/
 backend/instance/
 *.pyc
 
-# Node / React
+# Node / React (Bloquea node_modules donde sea que estén)
+node_modules/
 backend/frontend/node_modules/
 backend/frontend/dist/
+dist/
 
 # Variables de entorno y bloqueos
 .env
